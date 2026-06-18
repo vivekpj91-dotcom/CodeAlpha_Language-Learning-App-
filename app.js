@@ -76,7 +76,7 @@ const State = {
 
     // Load data from localStorage
     load() {
-        const local = localStorage.getItem("lingozen_custom");
+        const local = localStorage.getItem("lang_learning_custom");
         if (local) {
             try { this.customDictionary = JSON.parse(local); } catch (e) { this.customDictionary = []; }
         }
@@ -84,7 +84,7 @@ const State = {
 
     // Save custom dictionary
     save() {
-        localStorage.setItem("lingozen_custom", JSON.stringify(this.customDictionary));
+        localStorage.setItem("lang_learning_custom", JSON.stringify(this.customDictionary));
     },
 
     // Retrieve active learning deck combining built-in and custom dictionary
@@ -173,7 +173,7 @@ function initApp() {
 
 // Setup Theme
 function setupTheme() {
-    const saved = localStorage.getItem("lingozen_theme") || "light";
+    const saved = localStorage.getItem("lang_learning_theme") || "light";
     document.documentElement.setAttribute("data-theme", saved);
 }
 
@@ -181,7 +181,7 @@ function toggleTheme() {
     const current = document.documentElement.getAttribute("data-theme");
     const next = current === "dark" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem("lingozen_theme", next);
+    localStorage.setItem("lang_learning_theme", next);
 }
 
 // ----------------------------------------------------

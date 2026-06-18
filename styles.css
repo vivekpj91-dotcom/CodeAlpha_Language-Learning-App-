@@ -1,4 +1,4 @@
-/* Zen Minimalist Language App Design System (White Background Default) */
+/* Minimalist Language Learning App Design System (White Background Default) */
 :root[data-theme="light"] {
     --bg-primary: #ffffff;
     --bg-secondary: #fafafa;
@@ -312,7 +312,7 @@ body {
     color: var(--text-secondary);
 }
 
-/* 3D Flashcard Structure - Pure Zen Aesthetic */
+/* 3D Flashcard Structure - Pure Minimalist Aesthetic */
 .flashcard-card {
     width: 100%;
     max-width: 580px;
