@@ -1,6 +1,6 @@
-# LingoZen — Minimalist Language Learning App
+# Language Learning App — Minimalist Study Tool
 
-LingoZen is a clean, distraction-free language learning application built using HTML5, Vanilla CSS3, and Vanilla JavaScript (ES6+). It helps users master vocabulary, grammar, and conversational phrases across multiple target languages using interactive 3D flashcards with audio pronunciations, dynamic testing quizzes, and a custom vocabulary dictionary.
+Language Learning App is a clean, distraction-free language learning application built using HTML5, Vanilla CSS3, and Vanilla JavaScript (ES6+). It helps users master vocabulary, grammar, and conversational phrases across multiple target languages using interactive 3D flashcards with audio pronunciations, dynamic testing quizzes, and a custom vocabulary dictionary.
 
 ![Aesthetic](https://img.shields.io/badge/Aesthetic-Zen%20Minimalism-lightgrey?style=for-the-badge)
 ![Tech Stack](https://img.shields.io/badge/Tech-HTML%20%7C%20CSS%20%7C%20JS-blue?style=for-the-badge)
@@ -47,4 +47,4 @@ Boost your learning speeds with integrated keyboard shortcuts (during Lessons):
 
 ## 🚀 Getting Started
 
-No installation or build steps are required. Simply open `index.html` in any modern web browser to run LingoZen locally.
+No installation or build steps are required. Simply open `index.html` in any modern web browser to run the Language Learning App locally.
